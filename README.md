@@ -2,4 +2,18 @@
   <img src="banner.png" width="100%" alt="Ayanna Negi Banner">
 </p>
 
-## Hi 👋 I'm Ayanna Negi 🌸
+<h1 align="center">Hi 👋, I'm Ayanna Negi</h1>
+
+<p align="center">
+  Computer Science Student
+</p>
+
+<p align="center">
+  Data Science • Algorithms • Software Development
+</p>
+
+<p align="center">
+  Turning data into insights and ideas into projects.
+</p>
+
+<hr>
